@@ -73,6 +73,7 @@ const categories = [
   { id:"all", nameAr:"الكل", nameEn:"All" },
   { id:"cold", nameAr:"مشروبات باردة", nameEn:"Cold Drinks" },
   { id:"hot", nameAr:"مشروبات ساخنة", nameEn:"Hot Drinks" },
+  { id:"hot", nameAr:"كيك", nameEn:"cake" },
   { id:"juices", nameAr:"عصائر طبيعية", nameEn:"Natural Juices" },
   { id:"shakes", nameAr:"ميلك شيك", nameEn:"Milkshakes" },
   { id:"pancake", nameAr:"بان كيك", nameEn:"Pancake" },
@@ -84,15 +85,17 @@ const categories = [
 
 const menuItems = [
   { nameAr:"ماء", nameEn:"Water", price:500, category:"cold", image:"imeges/1 (9).jpg" },
+  { nameAr:"صودا ليمون", nameEn:"soda", price:1000, category:"cold", image:"22.jpg" },
   { nameAr:"كولا / سبرايت / فانتا", nameEn:"Cola / Sprite / Fanta", price:1000, category:"cold", image:"imeges/1 (15).jpg" },
   { nameAr:"مشروب طاقة", nameEn:"Energy Drink", price:2000, category:"cold", image:"imeges/1 (13).jpg" },
+  { nameAr:"مكسيكي", nameEn:"mexici", price:3000, category:"cold", image:"19.jpg" },
   { nameAr:"موهيتو بلو هواي", nameEn:"Blue Hawaii Mojito", price:3000, category:"cold", image:"New folder/ice cold  hot drinks/photo_2026-06-27_04-52-24.jpg" },
   { nameAr:"موهيتو فراولة", nameEn:"Strawberry Mojito", price:3000, category:"cold", image:"New folder/ice cold  hot drinks/photo_2026-06-27_08-59-49.jpg" },
   { nameAr:"موهيتو ليمون والنعناع", nameEn:"Lemon And Mint Mojito", price:3000, category:"cold", image:"New folder/ice cold  hot drinks/photo_2026-06-27_08-59-53.jpg" },
   { nameAr:"آيس كوفي", nameEn:"Iced Coffee", price:3000, category:"cold", image:"New folder/ice cold  hot drinks/photo_2026-06-27_08-59-10.jpg" },
   { nameAr:"آيس أمريكانو", nameEn:"Iced Americano", price:3000, category:"cold", image:"New folder/ice cold  hot drinks/photo_2026-06-27_08-59-20.jpg" },
-  { nameAr:"سلاشي مكس توت", nameEn:"mix berries slushie", price:3000, category:"cold", image:"14.jpg" },
-  { nameAr:"سلاشي كيوي", nameEn:"kiwi slushie", price:3000, category:"cold", image:"15.jpg" },
+  { nameAr:"سلاشي مكس توت", nameEn:"mix berries slushie", price:4000, category:"cold", image:"14.jpg" },
+  { nameAr:"سلاشي كيوي", nameEn:"kiwi slushie", price:4000, category:"cold", image:"15.jpg" },
   
   { nameAr:"شاي", nameEn:"Tea", price:500, category:"hot", image:"New folder/hot drinks/1.jpg" },
   { nameAr:"قهوة", nameEn:"Coffee", price:2000, category:"hot", image:"New folder/hot drinks/2.jpg" },
@@ -103,6 +106,9 @@ const menuItems = [
   { nameAr:"حليب و لوتس", nameEn:"Milk with Lotus", price:3000, category:"hot", image:"New folder/hot drinks/7.jpg" },
   { nameAr:"حليب و فستق", nameEn:"Milk with Pistachio", price:3000, category:"hot", image:"New folder/hot drinks/8.jpg" },
   { nameAr:"حليب و كندر", nameEn:"Milk with Kinder", price:3000, category:"hot", image:"New folder/hot drinks/9.jpg" },
+
+  { nameAr:"نمبر وان", nameEn:"Number One", price:500, category:"cake", image:"24.jpg" },
+  { nameAr:"بوب كيك", nameEn:"Pop Kek", price:500, category:"cake", image:"23.jpg" },
 
   { nameAr:"عصير برتقال", nameEn:"Orange Juice", price:4000, category:"juices", image:"New folder/juceeee/photo_10_2026-06-27_05-57-28.jpg" },
   { nameAr:"عصير ليمون", nameEn:"Lemon Juice", price:4000, category:"juices", image:"New folder/juceeee/photo_11_2026-06-27_05-57-28.jpg" },
@@ -138,6 +144,7 @@ const menuItems = [
   { nameAr:"انجليزي", nameEn:"English", price:6000, category:"shisha", image:"hookah/photo_2026-06-27_04-08-53.jpg" },
   { nameAr:"ليمون و نعناع", nameEn:"Lemon Mint", price:6000, category:"shisha", image:"hookah/photo_2026-06-27_04-07-55.jpg" },
   { nameAr:"علك و نعناع", nameEn:"Gum Mint", price:6000, category:"shisha", image:"hookah/photo_2026-06-27_04-08-42.jpg" },
+  { nameAr:"طبيعي", nameEn:"natural", price:8000, category:"shisha", image:"21.jpg" },
 
   { nameAr:"لفة دجاج", nameEn:"Chicken Wrap", price:2000, category:"food", image:"imeges/1 (22).jpg" },
   { nameAr:"لفة لحم", nameEn:"Meat Wrap", price:3000, category:"food", image:"imeges/1 (21).jpg" },
@@ -154,6 +161,7 @@ const menuItems = [
   { nameAr:"كريسبي بوكس", nameEn:"Crispy Box", price:7000, category:"food", image:"imeges/1 (5).jpg" },
   { nameAr:"لحم عجين", nameEn:"Lahm Bi Ajeen", price:5000, category:"food", image:"imeges/1 (10).jpg" },
   { nameAr:"بيتزا دجاج", nameEn:"Chicken Pizza", price:9000, category:"food", image:"imeges/1 (16).jpg" },
+  { nameAr:"بيتزابيبروني", nameEn:"pepperoni Pizza", price:9000, category:"food", image:"20.jpg" },
   { nameAr:"بيتزا لحم", nameEn:"Meat Pizza", price:11000, category:"food", image:"imeges/1 (17).jpg" },
   { nameAr:"ريزو كريسبي", nameEn:"Crispy Rizo", price:6500, category:"food", image:"imeges/1 (18).jpg" },
   { nameAr:"ريزو دجاج", nameEn:"Chicken Rizo", price:6500, category:"food", image:"imeges/1 (8).jpg" },
